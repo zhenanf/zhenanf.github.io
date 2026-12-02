@@ -15,7 +15,9 @@ latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
-I am currently a Staff Research Engineer at the Huawei Vancouver Research Center, where I focus on optimizing large language model (LLM) inference and deployment on Huawei’s CloudMatrix SuperPod (华为云超节点). My recent work centers on scaling LLM serving for SuperPod-scale infrastructure, addressing the challenges that arise when running mixture-of-experts (MoE) models such as DeepSeek, Kimi, and Qwen on hundreds of interconnected NPUs. We recently presented some of this work in our technical report, [xDeepServe: LLM Serving on SuperPod-Scale Infrastructure](https://arxiv.org/abs/2508.02520){:target="\_blank"}.
+I am currently a Staff Research Engineer at the Huawei Vancouver Research Center, where I work on systems for large language models (LLMs). My recent work focuses on reinforcement learning (RL) frameworks, primarily through contributions to [AReaL](https://github.com/areal-project/AReaL){:target="\_blank"}, an open-source system for large-scale asynchronous RL. I am interested in building efficient and scalable infrastructure for training LLMs with reinforcement learning.
+
+Previously, I worked on LLM inference and deployment on Huawei’s CloudMatrix SuperPod (华为云超节点), addressing the challenges of serving mixture-of-experts (MoE) models across hundreds of interconnected NPUs. Some of this work is described in our technical report, [xDeepServe: LLM Serving on SuperPod-Scale Infrastructure](https://arxiv.org/abs/2508.02520){:target="\_blank"}.
 
 Prior to my current work on LLMs, I contributed to the design and development of [OptVerse(天筹求解器)](https://www.huaweicloud.com/product/modelarts/optverse.html){:target="\_blank"}, Huawei’s in-house large-scale optimization solver, focusing on algorithmic innovations and system-level integration for real-world optimization tasks in the cloud.
 
